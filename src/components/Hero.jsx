@@ -63,7 +63,7 @@ const Hero = () => {
       {/* Bio */}
       <div className="flex justify-center items-center text-white text-lg max-w-[400px] mx-auto mt-2 px-10">
         <p className="font-inter leading-relaxed text-center">
-          I am a 8th semester student studying <span className="gradient-text font-medium">Artificial Intelligence</span>, with a keen interest in learning how AI works. I also enjoy <span className="gradient-text font-medium">web development</span> and building simple, functional websites in my free time.
+          I'm an AI engineer based in Lahore. I studied Artificial Intelligence at FAST NUCES, and since graduating I've spent most of my time building LLM agents, RAG pipelines, and backend systems that connect language models to real workflows. I enjoy taking a messy problem and turning it into something that actually runs and holds up.
         </p>
       </div>
       

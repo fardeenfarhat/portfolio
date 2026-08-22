@@ -1,30 +1,34 @@
 [
   {
-  "title": "AI Engineer",
-  "company": "Deploy Boys (Remote)",
-  "location": "San Francisco, CA",
-  "period": "Sept 2025 - Present",
-  "description": "Architected scalable backend systems and multi-agent AI automation platforms integrating LLM reasoning with real-world tools. Built secure JWT-based APIs, deployed 8+ AI agents using OpenClaw, implemented n8n workflow orchestration, and developed Eventbrite-integrated AI event automation pipelines for automated content generation and publishing.",
-  "technologies": [
-    "FastAPI",
-    "MongoDB",
-    "JWT",
-    "RBAC",
-    "OpenClaw",
-    "LLMs",
-    "n8n",
-    "Eventbrite API",
-    "REST APIs",
-    "Python"
-  ]
+    "title": "AI Engineer",
+    "company": "Deploy Boys (Remote)",
+    "location": "San Francisco, CA",
+    "period": "Sept 2025 - June 2026",
+    "description": "Architected scalable backend systems and multi agent AI automation platforms integrating LLM reasoning with real world tools. Built secure JWT-based APIs, deployed 8+ AI agents using OpenClaw, implemented n8n workflow orchestration, and developed a civic intelligence RAG system for indexing and retrieving municipal documents.",
+    "technologies": [
+      "FastAPI",
+      "MongoDB",
+      "JWT",
+      "RBAC",
+      "OpenClaw",
+      "LLMs",
+      "n8n",
+      "RAG",
+      "REST APIs",
+      "Python"
+    ]
   },
   {
     "title": "AI Engineer Intern",
     "company": "DevNeuron (Remote)",
     "location": "Sunnyvale, CA, USA",
-    "period": "June 2025 - Present",
+    "period": "June 2025 - Aug 2025",
     "description": "Contributing to a security-focused evaluation framework for analyzing LLM agent behavior and working on identifying vulnerabilities to improve agent safety in real-world environments.",
-    "technologies": ["Python", "LLM", "Security Analysis"]
+    "technologies": [
+      "Python",
+      "LLM",
+      "Security Analysis"
+    ]
   },
   {
     "title": "Lab Demonstrator - Database Systems",
@@ -32,7 +36,11 @@
     "location": "Islamabad, Pakistan",
     "period": "Jan 2025 - June 2025",
     "description": "Conducted lab sessions on relational databases, SQL, normalization, and indexing. Provided assistance in debugging SQL queries and mentoring students on database concepts.",
-    "technologies": ["SQL", "Relational Databases", "Normalization"]
+    "technologies": [
+      "SQL",
+      "Relational Databases",
+      "Normalization"
+    ]
   },
   {
     "title": "Lab Demonstrator - Artificial Intelligence",
@@ -40,6 +48,10 @@
     "location": "Islamabad, Pakistan",
     "period": "Jan 2025 - June 2025",
     "description": "Facilitated sessions on search algorithms, supervised learning, and intelligent agent design. Assisted students with ML model implementation and guided discussions on AI ethics.",
-    "technologies": ["Python", "Machine Learning", "AI Ethics"]
+    "technologies": [
+      "Python",
+      "Machine Learning",
+      "AI Ethics"
+    ]
   }
-] 
+]

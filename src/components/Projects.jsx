@@ -117,17 +117,24 @@ const Projects = () => {
               &times;
             </button>
             
-            <div className="flex items-center justify-between pr-12 mb-2">
+            <div className="flex items-center justify-between gap-4 pr-12 mb-2 flex-wrap">
               <h2 className="text-3xl lg:text-4xl font-poppins font-medium gradient-text text-shadow mb-2">
                 {projects.name}
               </h2>
-              <button 
-                className="flex items-center gap-2 bg-transparent border border-purple-500/50 text-purple-400 hover:bg-purple-500/10 px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105 font-inter text-sm"
-                onClick={() => window.open(projects.link, "_blank")}
-              >
-                <FaGithub className="text-lg" />
-                <span>GitHub</span>
-              </button>
+              {projects.link ? (
+                <button 
+                  className="flex items-center gap-2 bg-transparent border border-purple-500/50 text-purple-400 hover:bg-purple-500/10 px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105 font-inter text-sm flex-shrink-0"
+                  onClick={() => window.open(projects.link, "_blank")}
+                >
+                  <FaGithub className="text-lg" />
+                  <span>GitHub</span>
+                </button>
+              ) : (
+                <span className="flex items-center gap-1.5 bg-neutral-800/80 border border-neutral-700/80 text-neutral-400 px-3 py-1.5 rounded-lg font-inter text-xs flex-shrink-0">
+                  <span className="w-2 h-2 rounded-full bg-amber-400/80 inline-block animate-pulse"></span>
+                  Private Project
+                </span>
+              )}
             </div>
             {/* Thin gradient line separator below heading */}
             <div className="w-full h-0.5 mb-2 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-indigo-500 opacity-80" />
