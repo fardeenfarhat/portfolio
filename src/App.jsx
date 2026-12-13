@@ -4,6 +4,7 @@ import Hero from "./components/Hero.jsx";
 import Projects from "./components/Projects.jsx";
 import Technologies from "./components/Technologies.jsx";
 import Experience from "./components/Experience.jsx";
+import Research from "./components/Research.jsx";
 
 function App() {
   return (
@@ -28,8 +29,9 @@ function App() {
         <div className="flex flex-col lg:flex-row min-h-screen">
           <Hero />
           <div className="lg:ml-[35%] lg:w-[65%] w-full">
-            <Technologies />
+            <Research />
             <Experience />
+            <Technologies />
             <Projects />
           </div>
         </div>

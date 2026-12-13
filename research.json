@@ -1,0 +1,89 @@
+{
+  "papers": [
+    {
+      "title": "Classical Image Processing Pipeline for Real-Time Road Boundary Detection from UAV Imagery on Unmarked Roads",
+      "status": "Accepted",
+      "statusNote": "To be presented",
+      "venueType": "Conference",
+      "venue": "ITNG 2027",
+      "venueFull": "International Conference on Information Technology: New Generations",
+      "venueLink": "https://www.itng.info/",
+      "year": "2027",
+      "authors": [
+        "Fardeen Farhat",
+        "Zain Ul Wahab",
+        "Sahar Saeed",
+        "Umarah Qaseem",
+        "Shahela Saif",
+        "Noshina Tariq",
+        "Farrukh Aslam Khan",
+        "Sajjad Hussain Chauhdary"
+      ],
+      "role": "First author",
+      "contribution": "Designed the six-stage classical image processing pipeline for unmarked road boundary detection, course deviation logic, AeroPave integration, and experimental evaluation on UAV footage. Led manuscript drafting and analysis.",
+      "summary": "Lane detection methods assume painted markings, which are often faded or missing on South Asian roads. This paper presents a six-stage classical image processing pipeline (bilateral filtering, HSV road segmentation, morphological cleanup, trapezoid ROI, row-scan boundary extraction, RANSAC-style line fitting) that finds road edges from drone footage with no training data and turns them into HOLD / CORRECT / STEER navigation commands. It runs inside the AeroPave inspection platform alongside pothole detection.",
+      "highlights": [
+        {
+          "value": "99.8%",
+          "label": "Boundary detection rate"
+        },
+        {
+          "value": "91.2%",
+          "label": "Dual boundary rate"
+        },
+        {
+          "value": "~36 ms",
+          "label": "Per frame, CPU only"
+        }
+      ],
+      "tags": [
+        "UAV",
+        "Classical CV",
+        "HSV Segmentation",
+        "RANSAC",
+        "OpenCV"
+      ]
+    },
+    {
+      "title": "AI-Powered Pothole Detection via Aerial Drone Footage Using Computer Vision",
+      "status": "Under Review",
+      "statusNote": "",
+      "venueType": "Journal",
+      "venue": "Signal, Image and Video Processing",
+      "venueFull": "Springer Nature",
+      "venueLink": "https://link.springer.com/journal/11760",
+      "year": "",
+      "authors": [
+        "Zain Ul Wahab",
+        "Fardeen Farhat",
+        "Sahal Saeed",
+        "Umarah Qaseem",
+        "Sabina Akhtar"
+      ],
+      "role": "Co-first author",
+      "contribution": "Contributed to implementing and evaluating the detection architectures, particularly Faster R-CNN and transformer-based models (DETR and Deformable DETR). Worked on comparative performance analysis, computational efficiency assessment, and interpretation of experimental results.",
+      "summary": "We built a new aerial pothole dataset of 16,469 drone images from Islamabad's H-13 corridor and benchmarked twelve detectors across one-stage, two-stage, transformer and lightweight families under identical conditions. YOLOv11m came out on top, while plain DETR collapsed in the low-instance regime where Deformable DETR held up, a 63-point gap. The accuracy, latency and parameter-efficiency results are turned into concrete recommendations for onboard versus offline UAV processing.",
+      "highlights": [
+        {
+          "value": "94.45%",
+          "label": "mAP@50 (YOLOv11m)"
+        },
+        {
+          "value": "12",
+          "label": "Detectors benchmarked"
+        },
+        {
+          "value": "16,469",
+          "label": "Aerial images collected"
+        }
+      ],
+      "tags": [
+        "Object Detection",
+        "YOLO",
+        "DETR",
+        "UAV",
+        "Benchmarking"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,20 @@
 [
   {
+    "title": "AI Solutions Engineer",
+    "company": "Techanzy Limited (Onsite)",
+    "location": "Lahore, Pakistan",
+    "period": "Sept 2026 - Present",
+    "description": "Build custom AI agents for client businesses across voice calling, email, and SMS, along with monitoring agents that track agent activity, delivered through Techanzy's partner Implement AI. Built Lucy, a voice agent that re-engages dormant leads for a self-storage client, grounded in unit pricing tables and multi-location data to answer customer questions on live calls.",
+    "technologies": [
+      "Voice Agents",
+      "AI Agents",
+      "Email Automation",
+      "SMS Automation",
+      "Agent Monitoring",
+      "LLMs"
+    ]
+  },
+  {
     "title": "AI Engineer",
     "company": "Deploy Boys (Remote)",
     "location": "San Francisco, CA",
